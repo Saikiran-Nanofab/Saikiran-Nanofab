@@ -39,17 +39,16 @@ Recovered alignment accuracy from 2µm drift to sub-micron precision.
 
 ## Publications
 
-- Pichkari S. et al. — Soft Matter, 2025 · [DOI link]
-- Pichkari S. et al. — Soft Matter, 2023 · [DOI link]  
-- Pichkari S. et al. — Nanoscale Advances, 2023 · [DOI link]
+- Pichkari S. et al. — Soft Matter, 2025 · https://pubs.rsc.org/en/content/articlelanding/2025/sm/d5sm00377f
+- Pichkari S. et al. — Soft Matter, 2023 · https://pubs.rsc.org/en/content/articlehtml/2023/sm/d3sm00221g
+- Pichkari S. et al. — Nanoscale Advances, 2023 · https://doi.org/10.1039/D2NA00667G
 
 ## Currently
 
 📍 Canada  
 🎯 Targeting nanofabrication engineering roles in Edmonton, Montreal, Toronto  
 📧 saikiran.pichkari@hotmail.com  
-💼 [LinkedIn](your-linkedin-url)
-```
+💼 https://www.linkedin.com/in/pichkari-saikiran689/
 
 **Repo 1 — DOE Spin Coating Analysis**
 
